@@ -6,7 +6,7 @@ import HeaderFilter from "../homepage/HeaderFilter";
 import "swiper/css";
 import "swiper/css/pagination";
 import "swiper/css/navigation";
-import useDeviceDetect from "@/libs/hooks/useDeviceDetect";
+import useDeviceDetect from "../../../libs/hooks/useDeviceDetect";
 
 const withLayoutMain = (Component: any) => {
   return (props: any) => {
